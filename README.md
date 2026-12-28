@@ -6,8 +6,6 @@ Object-Oriented Programming lab record.
 |---|---|
 | **Student** | Yudish R |
 | **Register No.** | 2117250020529 |
-| **Department** | CSE |
-| **College** | Rajalakshmi Institute of Technology |
 
 ## Experiment 1: Sum of numbers from 1 to N
 
@@ -33,8 +31,6 @@ Sum from 1 to 10 is:55
 ----------------------------
 Name: YUDISH R
 Reg. no: 2117250020529
-Department: CSE
-College: Rajalakshmi Institute of Technology
 ----------------------------
 ```
 
@@ -46,8 +42,6 @@ Invalid input:N cannot be negative
 ----------------------------
 Name: YUDISH R
 Reg. no: 2117250020529
-Department: CSE
-College: Rajalakshmi Institute of Technology
 ----------------------------
 ```
 

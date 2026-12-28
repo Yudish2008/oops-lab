@@ -2,8 +2,6 @@
  * Experiment 1: Sum of numbers from 1 to N
  * Student    : YUDISH R
  * Reg. No.   : 2117250020529
- * Department : CSE
- * College    : Rajalakshmi Institute of Technology
  *
  * Adapted from expt1/sum.java in https://github.com/yokeshwaranarunachalam/oop-lab
  */
@@ -29,8 +27,6 @@ public class Student {
         System.out.println("----------------------------");
         System.out.println("Name: YUDISH R");
         System.out.println("Reg. no: 2117250020529");
-        System.out.println("Department: CSE");
-        System.out.println("College: Rajalakshmi Institute of Technology");
         System.out.println("----------------------------");
         sc.close();
     }
