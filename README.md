@@ -43,55 +43,83 @@ Replace `Student` with the main class from the table above.
 - **Exp 12:** start `RMIServer` first, then `RMIClient`.
 - **Exp 14 and 15:** need JavaFX, for example `javac --module-path <javafx-lib> --add-modules javafx.controls,javafx.media *.java`, and the same flags with `java`.
 
-## Screenshots
+## Screenshots (Eclipse IDE)
 
-Captured from real runs of each program. The input values are shown at the top of each console window.
+Captured from real runs in Eclipse IDE.
 
-### exp1
+### exp1 (10 screenshots)
 
-![exp1 output1_valid](exp1/screenshots/output1_valid.png)
+![exp1 tc1](exp1/screenshots/tc1.png)
+![exp1 tc2](exp1/screenshots/tc2.png)
+![exp1 tc3](exp1/screenshots/tc3.png)
+![exp1 tc4](exp1/screenshots/tc4.png)
+![exp1 tc5](exp1/screenshots/tc5.png)
+![exp1 tc6](exp1/screenshots/tc6.png)
+![exp1 tc7](exp1/screenshots/tc7.png)
+![exp1 tc8](exp1/screenshots/tc8.png)
+![exp1 tc9](exp1/screenshots/tc9.png)
+![exp1 tc10](exp1/screenshots/tc10.png)
 
-![exp1 output2_negative](exp1/screenshots/output2_negative.png)
+### exp2 (10 screenshots)
 
-### exp2
+![exp2 tc1](exp2/screenshots/tc1.png)
+![exp2 tc2](exp2/screenshots/tc2.png)
+![exp2 tc3](exp2/screenshots/tc3.png)
+![exp2 tc4](exp2/screenshots/tc4.png)
+![exp2 tc5](exp2/screenshots/tc5.png)
+![exp2 tc6](exp2/screenshots/tc6.png)
+![exp2 tc7](exp2/screenshots/tc7.png)
+![exp2 tc8](exp2/screenshots/tc8.png)
+![exp2 tc9](exp2/screenshots/tc9.png)
+![exp2 tc10](exp2/screenshots/tc10.png)
 
-![exp2 output1_single](exp2/screenshots/output1_single.png)
+### exp5 (10 screenshots)
 
-![exp2 output2_range](exp2/screenshots/output2_range.png)
+![exp5 tc1](exp5/screenshots/tc1.png)
+![exp5 tc2](exp5/screenshots/tc2.png)
+![exp5 tc3](exp5/screenshots/tc3.png)
+![exp5 tc4](exp5/screenshots/tc4.png)
+![exp5 tc5](exp5/screenshots/tc5.png)
+![exp5 tc6](exp5/screenshots/tc6.png)
+![exp5 tc7](exp5/screenshots/tc7.png)
+![exp5 tc8](exp5/screenshots/tc8.png)
+![exp5 tc9](exp5/screenshots/tc9.png)
+![exp5 tc10](exp5/screenshots/tc10.png)
 
-### exp5
+### exp7 (10 screenshots)
 
-![exp5 output1_banking](exp5/screenshots/output1_banking.png)
+![exp7 tc1](exp7/screenshots/tc1.png)
+![exp7 tc2](exp7/screenshots/tc2.png)
+![exp7 tc3](exp7/screenshots/tc3.png)
+![exp7 tc4](exp7/screenshots/tc4.png)
+![exp7 tc5](exp7/screenshots/tc5.png)
+![exp7 tc6](exp7/screenshots/tc6.png)
+![exp7 tc7](exp7/screenshots/tc7.png)
+![exp7 tc8](exp7/screenshots/tc8.png)
+![exp7 tc9](exp7/screenshots/tc9.png)
+![exp7 tc10](exp7/screenshots/tc10.png)
 
-### exp7
+### exp8 (1 screenshot)
 
-![exp7 output1_quotient](exp7/screenshots/output1_quotient.png)
+![exp8 tc1](exp8/screenshots/tc1.png)
 
-![exp7 output2_divide_by_zero](exp7/screenshots/output2_divide_by_zero.png)
+### exp9 (1 screenshot)
 
-### exp8
+![exp9 tc1](exp9/screenshots/tc1.png)
 
-![exp8 output1_race](exp8/screenshots/output1_race.png)
+### exp10 (2 screenshots)
 
-### exp9
+![exp10 tc1_server](exp10/screenshots/tc1_server.png)
+![exp10 tc2_client](exp10/screenshots/tc2_client.png)
 
-![exp9 output1_level_order](exp9/screenshots/output1_level_order.png)
+### exp12 (2 screenshots)
 
-### exp10
+![exp12 tc1_server](exp12/screenshots/tc1_server.png)
+![exp12 tc2_client](exp12/screenshots/tc2_client.png)
 
-![exp10 output1_server](exp10/screenshots/output1_server.png)
+### exp13 (1 screenshot)
 
-![exp10 output2_client](exp10/screenshots/output2_client.png)
-
-### exp12
-
-![exp12 output1_server](exp12/screenshots/output1_server.png)
-
-![exp12 output2_client](exp12/screenshots/output2_client.png)
-
-### exp13
-
-![exp13 output1_window](exp13/screenshots/output1_window.png)
+![exp13 tc1_window](exp13/screenshots/tc1_window.png)
 
 
 ## Attribution
