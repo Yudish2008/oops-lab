@@ -13,7 +13,7 @@ public class Main11A {
 
         try {
             
-            String ip="10.166.204.191";
+            String ip="127.0.0.1";
             socket = new Socket(ip, port);
 
             PrintWriter out = new PrintWriter(socket.getOutputStream(), true);

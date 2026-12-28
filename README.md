@@ -24,7 +24,7 @@ Object-Oriented Programming lab record.
 | 14 | [exp14](exp14) | `BasicMediaPlayer.java` | JavaFX media player | Not compiled (needs JavaFX) |
 | 15 | [exp15](exp15) | `RealTimeDataVisualizer.java` | JavaFX real-time chart | Not compiled (needs JavaFX) |
 
-Experiments 3, 4, 6 are not in the source repository.
+Experiments 3, 4, 6 are not in the source repository. Experiments 11, 14 and 15 have no screenshots yet (they need MySQL / JavaFX).
 
 ## How to run
 
@@ -43,28 +43,56 @@ Replace `Student` with the main class from the table above.
 - **Exp 12:** start `RMIServer` first, then `RMIClient`.
 - **Exp 14 and 15:** need JavaFX, for example `javac --module-path <javafx-lib> --add-modules javafx.controls,javafx.media *.java`, and the same flags with `java`.
 
-## Sample output (real runs)
+## Screenshots
 
-Exp 1, input `10`:
+Captured from real runs of each program. The input values are shown at the top of each console window.
 
-```
-Enter the limit:
-Sum from 1 to 10 is:55
-----------------------------
-Name: YUDISH R
-Reg. no: 2117250020529
-----------------------------
-```
+### exp1
 
-Exp 2, input `10 30`:
+![exp1 output1_valid](exp1/screenshots/output1_valid.png)
 
-```
-Prime numbers between 10 and 30: 11 13 17 19 23 29
-----------------------------
-Name: YUDISH R
-Reg. no: 2117250020529
-----------------------------
-```
+![exp1 output2_negative](exp1/screenshots/output2_negative.png)
+
+### exp2
+
+![exp2 output1_single](exp2/screenshots/output1_single.png)
+
+![exp2 output2_range](exp2/screenshots/output2_range.png)
+
+### exp5
+
+![exp5 output1_banking](exp5/screenshots/output1_banking.png)
+
+### exp7
+
+![exp7 output1_quotient](exp7/screenshots/output1_quotient.png)
+
+![exp7 output2_divide_by_zero](exp7/screenshots/output2_divide_by_zero.png)
+
+### exp8
+
+![exp8 output1_race](exp8/screenshots/output1_race.png)
+
+### exp9
+
+![exp9 output1_level_order](exp9/screenshots/output1_level_order.png)
+
+### exp10
+
+![exp10 output1_server](exp10/screenshots/output1_server.png)
+
+![exp10 output2_client](exp10/screenshots/output2_client.png)
+
+### exp12
+
+![exp12 output1_server](exp12/screenshots/output1_server.png)
+
+![exp12 output2_client](exp12/screenshots/output2_client.png)
+
+### exp13
+
+![exp13 output1_window](exp13/screenshots/output1_window.png)
+
 
 ## Attribution
 
