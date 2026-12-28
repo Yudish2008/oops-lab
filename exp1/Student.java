@@ -2,8 +2,6 @@
  * Experiment 1: Sum of numbers from 1 to N
  * Student    : YUDISH R
  * Reg. No.   : 2117250020529
- *
- * Adapted from expt1/sum.java in https://github.com/yokeshwaranarunachalam/oop-lab
  */
 import java.util.Scanner;
 
